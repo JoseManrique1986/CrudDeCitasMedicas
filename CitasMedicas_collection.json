@@ -1,0 +1,349 @@
+{
+  "info": {
+    "name": "CitasMedicasHospitalarias - Colección (Tu Modelo)",
+    "_postman_id": "20250822134829",
+    "description": "Colección alineada a tu entidad Doctor (nombre_doctor, dni, fechaNacimiento, email).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Pacientes",
+      "item": [
+        {
+          "name": "Crear Paciente",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/pacientes",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "pacientes"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\"nombre\": \"Ana P\\u00e9rez\", \"dni\": \"12345678\", \"fechaNacimiento\": \"1990-05-10\", \"telefono\": \"999888777\", \"correo\": \"ana@example.com\", \"activo\": true}"
+            }
+          }
+        },
+        {
+          "name": "Listar Pacientes",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8080/api/v1/pacientes",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "pacientes"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Obtener Paciente por ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8080/api/v1/pacientes/1",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "pacientes",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Actualizar Paciente",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/pacientes/1",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "pacientes",
+                "1"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\"nombre\": \"Ana P.\", \"dni\": \"12345678\", \"fechaNacimiento\": \"1990-05-10\", \"telefono\": \"999000111\", \"correo\": \"ana.p@example.com\", \"activo\": true}"
+            }
+          }
+        },
+        {
+          "name": "Eliminar Paciente",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "http://localhost:8080/api/v1/pacientes/1",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "pacientes",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Doctores (Tu modelo)",
+      "item": [
+        {
+          "name": "Crear Doctor",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/doctores",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "doctores"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\"nombre_doctor\": \"Dr. Carlos\", \"dni\": \"87654321\", \"fechaNacimiento\": \"1980-01-15\", \"telefono\": \"987654321\", \"email\": \"carlos@hosp.com\", \"activo\": true}"
+            }
+          }
+        },
+        {
+          "name": "Listar Doctores",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8080/api/v1/doctores",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "doctores"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Obtener Doctor por ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8080/api/v1/doctores/1",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "doctores",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Actualizar Doctor",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/doctores/1",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "doctores",
+                "1"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\"nombre_doctor\": \"Dr. Carlos Actualizado\", \"dni\": \"87654321\", \"fechaNacimiento\": \"1980-01-15\", \"telefono\": \"987650000\", \"email\": \"carlos.actualizado@hosp.com\", \"activo\": true}"
+            }
+          }
+        },
+        {
+          "name": "Eliminar Doctor",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "http://localhost:8080/api/v1/doctores/1",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "doctores",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Citas",
+      "item": [
+        {
+          "name": "Crear Cita",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/citas",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "citas"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\"pacienteId\": 1, \"doctorId\": 1, \"fecha\": \"2025-09-01\", \"hora\": \"10:30\", \"estado\": \"PROGRAMADA\", \"notas\": \"Primera consulta\", \"activo\": true}"
+            }
+          }
+        },
+        {
+          "name": "Listar Citas",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8080/api/v1/citas",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "citas"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Obtener Cita por ID",
+          "request": {
+            "method": "GET",
+            "url": {
+              "raw": "http://localhost:8080/api/v1/citas/1",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "citas",
+                "1"
+              ]
+            }
+          }
+        },
+        {
+          "name": "Actualizar Cita",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:8080/api/v1/citas/1",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "citas",
+                "1"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\"fecha\": \"2025-09-02\", \"hora\": \"11:00\", \"estado\": \"REPROGRAMADA\", \"notas\": \"Cambio de horario\"}"
+            }
+          }
+        },
+        {
+          "name": "Eliminar Cita",
+          "request": {
+            "method": "DELETE",
+            "url": {
+              "raw": "http://localhost:8080/api/v1/citas/1",
+              "host": [
+                "localhost"
+              ],
+              "path": [
+                "api",
+                "v1",
+                "citas",
+                "1"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
